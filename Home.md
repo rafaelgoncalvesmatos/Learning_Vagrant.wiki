@@ -1,0 +1,1 @@
+Manual para utilizacao do Vagrant, conteúdo é passado para qualquer pessoa que deseje aprender.
